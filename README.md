@@ -1,2 +1,3 @@
 # my-college-demo
 This is my first Git Repository.
+Author- G.Sandhya
